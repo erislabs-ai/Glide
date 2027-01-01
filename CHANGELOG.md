@@ -6,6 +6,7 @@ Found on a Windows 10 PC with WO Mic, where 0.8.1 heard nothing; the fix is **no
 - **New setting: Microphone.** Pick the device yourself, or leave it on Automatic. A change takes effect right away. If your choice is unplugged, Glide uses the automatic one until the next time it opens the microphone with yours connected.
 - **Settings fits small screens.** The window is shorter and opens with the Save button on screen, also at 1366x768.
 - `--selftest` lists the recording devices and which one Glide uses. `glide.exe` shows its real version in Explorer (it still said 0.5.12).
+- **The app and installer icons match the mascot.** They still showed the old ghost; the tray icon was already right.
 
 ## 0.8.1
 Tested with a virtual microphone under Wine; **not** yet on a real Windows PC.
