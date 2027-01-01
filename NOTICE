@@ -1,0 +1,8 @@
+Glide by Yune
+Copyright 2026-2027 Eris Labs
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Glide includes work by others: see LICENSE-SPEECH.txt (speech recognition and
+voice detection), LICENSE-FONTS.txt (Hanken Grotesk) and THIRD-PARTY-NOTICES.txt
+(Rust packages).

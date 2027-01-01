@@ -1,0 +1,27 @@
+Glide benchmarks (Windows, x64). Keys are read from environment variables
+for that one command only; nothing is stored.
+
+1) Prompt-cache pre-warm, about 3 cents for 10 trials:
+   Open PowerShell in this folder and run:
+     $env:ANTHROPIC_API_KEY="your key"; .\cache_bench.exe 10
+   Compares cold, pre-warmed, warm and "racing" requests: time to first
+   token (p50/p95), the tokens the API reports as uncached / written / read,
+   and the cost computed from them with Glide's price table. Check the cost
+   lines against the usage page of your Claude Console.
+
+2) Speech recognition, Deepgram Flux vs Nova-3, a few cents:
+     $env:DEEPGRAM_API_KEY="your key"; .\stt_bench.exe
+   Synthesizes 12 Glide-style commands (two with a mid-sentence pause),
+   streams them in real time through Glide's own Flux and Nova clients,
+   and prints connection time, last word -> final transcript (p50/p95),
+   eager end-of-turn time, word error rate, early cut-offs and cost.
+   (CPU and memory lines read Linux /proc and show 0 on Windows; use Task
+   Manager while it runs if you want those.)
+
+3) Claude Haiku 5.5 vs Sonnet 5.5 on 8 synthetic screens, under 20 cents:
+     $env:ANTHROPIC_API_KEY="your key"; .\model_compare.exe 5 --fresh
+   Time to first token and to the first valid action (p50/p95), whether
+   the first action is correct, and cost per request. Other modes:
+     .\model_compare.exe 5 --sizes --fresh     (Haiku at 3 screenshot sizes)
+     .\model_compare.exe 5 --remember --fresh  (does Glide's learning work)
+   Run from your PC, this includes your own network.

@@ -1,0 +1,25 @@
+GLIDE BY YUNE - QUICK START
+
+1. Run GlideSetup.exe
+   If Windows says "Windows protected your PC": click More info, then Run anyway.
+2. Settings opens: paste your Anthropic API key (console.anthropic.com)
+   and Deepgram API key (console.deepgram.com). Click Save.
+   No Deepgram key? Voice still works in English, recognised on your PC.
+   (Settings is also in the tray icon menu.)
+3. Allow the mic: Windows Settings > Privacy & security > Microphone >
+   "Let desktop apps access your microphone" = On.
+4. Talk: press Alt+C (or click the Glide mark at the top of the screen)
+   and say e.g. "Open Notepad and type hello".
+   No mic? Right-click the tray icon > Type a request...
+
+Keys:  Alt+C = talk   Ctrl+Alt+Esc = stop everything   Ctrl+Alt+M = mute
+Drag the mark to move Glide; it remembers the spot.
+Glide can draw on your screen; to remove drawings: tray icon > Clear screen drawings.
+When it is "Watching", Ctrl+Alt+Esc or the stop button ends it.
+
+If something goes wrong, these files help (paste %LOCALAPPDATA%\Glide into File Explorer):
+  - selftest.txt  (create it: Command Prompt >
+      cd %LOCALAPPDATA%\Programs\Glide
+      glide.exe --selftest )
+  - report.txt    (tray icon > Performance report)
+  - glide.log     (only if something went wrong)

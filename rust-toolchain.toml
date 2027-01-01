@@ -1,0 +1,8 @@
+# Pinned: with Rust 1.101.0 the windows-gnu builds crash at startup on real
+# Windows (0xC0000005). It uses native thread-locals there, and the linker
+# (binutils 2.41) writes base relocations for their offsets. Wine does not
+# show it. Before raising this, check that the x64 glide.exe has no type 3
+# (HIGHLOW) entries in .reloc, and run its --selftest on real Windows.
+[toolchain]
+channel = "1.100.1"
+targets = ["x86_64-pc-windows-gnu", "i686-pc-windows-gnu"]

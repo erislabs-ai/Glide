@@ -1,0 +1,15 @@
+[package]
+name = "glide-core"
+description = "Platform-agnostic brain of Glide by Yune: perception, context, Claude protocol, agent loop, VAD, safety."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+crossbeam-channel.workspace = true
+jpeg-encoder = "0.7"
+base64 = "0.22"
+
+[dev-dependencies]

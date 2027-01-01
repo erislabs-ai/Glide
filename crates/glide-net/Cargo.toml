@@ -1,0 +1,19 @@
+[package]
+name = "glide-net"
+description = "Network transports for Glide: Claude Messages streaming, Deepgram STT (WebSocket) and TTS (streaming HTTP)."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+glide-core = { path = "../glide-core" }
+tinyasr = { path = "../tinyasr" }
+serde_json.workspace = true
+crossbeam-channel.workspace = true
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+native-tls = "0.2"
+tungstenite = { version = "0.30", default-features = false, features = ["handshake"] }
+base64 = "0.22"
+
+[dev-dependencies]
+flate2 = "1"

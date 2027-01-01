@@ -1,0 +1,44 @@
+[package]
+name = "glide-hud"
+description = "Software-rendered HUD for Glide by Yune (tiny-skia + ab_glyph). No GPU required."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+glide-core = { path = "../glide-core" }
+tiny-skia = { version = "0.12", default-features = false, features = ["std", "simd"] }
+ab_glyph = "0.2"
+png = { version = "0.18", optional = true }
+serde_json = { workspace = true, optional = true }
+
+[features]
+default = []
+preview = ["png", "tiny-skia/png-format", "serde_json"]
+
+[[bin]]
+name = "hud-preview"
+required-features = ["preview"]
+
+[[bin]]
+name = "anim-preview"
+required-features = ["preview"]
+
+[[bin]]
+name = "demo-video"
+required-features = ["preview"]
+
+[[bin]]
+name = "demo-composite"
+required-features = ["preview"]
+
+[[example]]
+name = "board_preview"
+required-features = ["preview"]
+
+[[example]]
+name = "mark_spin"
+required-features = ["preview"]
+
+[dev-dependencies]
+serde_json = { workspace = true }
